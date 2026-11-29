@@ -224,17 +224,24 @@
 
                     dayDisplay.classList.add("dimmed");
                     dateDisplay.classList.add("dimmed");
+
+                    // Show Reminder in matching evening red
+                    reminderDisplay.textContent = "No medicine now";
+                    reminderDisplay.classList.add("evening-color");
+                    reminderDisplay.style.visibility = "visible";
                 }
                 else if (currentHour >= 21 && currentHour <= 23) {
                     // Bedtime: 9:00 PM up to 11:59 PM
                     periodDisplay.textContent = "BEDTIME";
                     periodDisplay.className = "period bedtime-color";
 
-                    iconDisplay.innerHTML = "&#x263E;&#xFE0E;";
-                    iconDisplay.style.visibility = "visible";
+                    dayDisplay.classList.add("dimmed");
+                    dateDisplay.classList.add("dimmed");
+                    // iconDisplay.innerHTML = "&#x263E;&#xFE0E;";
+                    // iconDisplay.style.visibility = "visible";
 
                     // Show Reminder in matching bedtime blue
-                    reminderDisplay.textContent = "Take your medicine";
+                    reminderDisplay.textContent = "No medicine now";
                     reminderDisplay.classList.add("bedtime-color");
                     reminderDisplay.style.visibility = "visible";
                 }
