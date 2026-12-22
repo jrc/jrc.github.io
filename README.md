@@ -1,4 +1,1 @@
-# ~jrc/
-
 Hello, world!
-
